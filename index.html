@@ -151,28 +151,10 @@
       background: var(--paper);
       color: var(--green-dark);
       border-color: var(--line);
-      box-shadow: none;
-      cursor: default;
+      box-shadow: 0 4px 0 #cfc3b6;
+      cursor: pointer;
     }
-    .btn-pin:hover { transform: none; color: var(--green-dark); background: var(--paper); }
-    .chip {
-      display: inline-block;
-      margin-left: 0.15rem;
-      padding: 0.1rem 0.5rem;
-      border-radius: 999px;
-      background: var(--cream);
-      color: var(--muted);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    .todo-note {
-      margin: -0.85rem 0 1.5rem;
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
+    .btn-pin:hover { background: var(--cream); color: var(--green); }
 
     /* Featured collection */
     .feature {
@@ -448,13 +430,11 @@
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg>
         YouTube — Homesteading for Beginners
       </a>
-      <!-- TODO: replace href with the 290 Frontier Company Pinterest profile URL once the business account is set up. -->
-      <a class="btn btn-pin" href="#pinterest-todo" id="pinterest-todo" aria-disabled="true">
+      <a class="btn btn-pin" href="https://www.pinterest.com/290frontierco/" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2C6.5 2 2 6.4 2 11.8c0 4.2 2.6 7.7 6.3 9-.1-.7-.2-1.8 0-2.6.2-.7 1.4-6 1.4-6s-.4-.7-.4-1.8c0-1.7 1-3 2.2-3 1 0 1.5.8 1.5 1.7 0 1-.7 2.6-1 4-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.2 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.5-5.4 5.1 0 1 .4 2.1.9 2.7a.4.4 0 0 1 .1.3c-.1.3-.2 1.2-.3 1.4-.1.2-.2.3-.4.2-1.5-.7-2.4-2.8-2.4-4.6 0-3.8 2.7-7.2 7.9-7.2 4.1 0 7.3 2.9 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.3-.6-2.7-1.4l-.7 2.8c-.3 1-1 2.2-1.5 3A10.5 10.5 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
-        Pinterest <span class="chip">Coming soon</span>
+        Pinterest
       </a>
     </nav>
-    <p class="todo-note">Pinterest link is a placeholder (TODO) until the business account is live.</p>
 
     <a class="feature" href="https://www.etsy.com/listing/4625504454" target="_blank" rel="noopener noreferrer">
       <img class="feature-banner" src="assets/banner-1680x420.png" width="1680" height="420" alt="290 Frontier Company — printable homestead plans from Texas">
